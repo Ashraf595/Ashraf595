@@ -10,7 +10,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/ashraful-islam-1b7b55364)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?logo=github)](https://github.com/Ashraf595)
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?logo=facebook)](https://facebook.com/ashraf595)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?logo=facebook)](https://www.facebook.com/ashraful.islam.595)
 [![Email](https://img.shields.io/badge/Email-Contact-red?logo=gmail)](mailto:ashraful7077@gmail.com)
 
 </div>
@@ -92,7 +92,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashraful-islam-1b7b55364)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ashraf595)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/ashraf595)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/ashraful.islam.595)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashraful7077@gmail.com)
 
 </div>
