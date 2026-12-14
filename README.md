@@ -6,13 +6,13 @@
 
 # 👋 Hi, I'm Ashraf
 
-**Full-Stack Developer • Numerical Computing Enthusiast • Open Source Contributor**
+### Full-Stack Developer · Numerical Computing Enthusiast · Open Source Contributor
 
 [LinkedIn](https://www.linkedin.com/in/ashraful-islam-1b7b55364) • [GitHub](https://github.com/Ashraf595) • [Facebook](https://www.facebook.com/ashraful.islam.595) • [Email](mailto:ashraful7077@gmail.com)
 
-</div>
-
 ---
+
+</div>
 
 ## 🚀 Featured Projects
 
